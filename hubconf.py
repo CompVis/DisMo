@@ -4,7 +4,7 @@ import torch
 dependencies = ["torch", "einops", "jaxtyping"]
 
 
-def cogvideox5b_i2v(*, pretrained: bool = True, vae_slicing: bool = True, vae_tiling: bool = True, **kwargs):
+def cogvideox5b_i2v_large(*, pretrained: bool = True, vae_slicing: bool = True, vae_tiling: bool = True, **kwargs):
     """
     Adapted CogVideoX-5B-I2V model.
     """
